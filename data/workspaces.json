@@ -1,0 +1,13 @@
+{
+  "active": "ws1",
+  "list": [
+    {
+      "id": "ws1",
+      "name": "Goody Foods Corp"
+    },
+    {
+      "id": "ws2",
+      "name": "NP USA"
+    }
+  ]
+}

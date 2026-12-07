@@ -1,0 +1,242 @@
+{
+  "delivery order charge": {
+    "account": "Merchandise Clearing Fee:Brokerage and Handling Fee:DO Charge",
+    "label": "DELIVERY ORDER CHARGE"
+  },
+  "usda service": {
+    "account": "Merchandise Clearing Fee:Brokerage and Handling Fee:USDA Handling",
+    "label": "USDA SERVICE"
+  },
+  "transfer charge lot 26196": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "Transfer Charge: Lot 26196"
+  },
+  "ace entry fee": {
+    "account": "Merchandise Clearing Fee:Brokerage and Handling Fee:Custom Entry fee",
+    "label": "ACE ENTRY FEE"
+  },
+  "isf": {
+    "account": "Merchandise Clearing Fee:Brokerage and Handling Fee:ISF Filing",
+    "label": "ISF"
+  },
+  "gate fee": {
+    "account": "Merchandise Clearing Fee:Terminal Fee:Gate charge",
+    "label": "GATE FEE"
+  },
+  "machine wrapped": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Stretch wrapped",
+    "label": "MACHINE WRAPPED"
+  },
+  "linehaul": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Trucking Charge",
+    "label": "LINEHAUL"
+  },
+  "transfer": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "TRANSFER"
+  },
+  "base rate": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Trucking Charge",
+    "label": "BASE RATE"
+  },
+  "regular chassis": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Chassis rental",
+    "label": "REGULAR CHASSIS"
+  },
+  "drayage": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Trucking Charge",
+    "label": "DRAYAGE"
+  },
+  "warehouse storage": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Storage & Mornitoring",
+    "label": "WAREHOUSE STORAGE"
+  },
+  "warehouse handling": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "WAREHOUSE HANDLING"
+  },
+  "fsis handling and stamping": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:FSIS service fee",
+    "label": "FSIS-HANDLING AND STAMPING"
+  },
+  "initial": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Storage & Mornitoring",
+    "label": "INITIAL"
+  },
+  "handling": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "HANDLING"
+  },
+  "shrink wrap": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Stretch wrapped",
+    "label": "SHRINK WRAP"
+  },
+  "transfer fee": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "TRANSFER FEE"
+  },
+  "lot charge outbound": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "LOT CHARGE - OUTBOUND"
+  },
+  "handling out": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "HANDLING OUT"
+  },
+  "stretchwrap": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Stretch wrapped",
+    "label": "STRETCHWRAP"
+  },
+  "reefer surcharge": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Reefer Plug In",
+    "label": "REEFER SURCHARGE"
+  },
+  "wire fee": {
+    "account": "Merchandise Clearing Fee:Brokerage and Handling Fee:Admin charge",
+    "label": "WIRE FEE"
+  },
+  "all in for 1st month products with usda inspection 07 28 2026 08 26 2026": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "All-in for 1st month (Products with USDA Inspection): (07/28/2026 - 08/26/2026)"
+  },
+  "all in for 1st month products with usda inspection 07 29 2026 08 27 2026": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "All-in for 1st month (Products with USDA Inspection): (07/29/2026 - 08/27/2026)"
+  },
+  "storage": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Storage & Mornitoring",
+    "label": "STORAGE"
+  },
+  "sorting": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Sorting charge",
+    "label": "SORTING"
+  },
+  "fuel surcharge": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Increasing Fuel Surcharge",
+    "label": "FUEL SURCHARGE"
+  },
+  "overweight": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Overweight Surcharge",
+    "label": "OVERWEIGHT"
+  },
+  "fsis label approval service charge": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:FSIS service fee",
+    "label": "FSIS label approval service charge"
+  },
+  "pallets charges": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Pallet charge",
+    "label": "PALLETS CHARGES"
+  },
+  "fsis pe exam": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:FSIS-Lab fee",
+    "label": "FSIS-PE EXAM"
+  },
+  "transfer charge lot 26213": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "Transfer Charge: Lot 26213"
+  },
+  "fedex hc": {
+    "account": "Merchandise Clearing Fee:Brokerage and Handling Fee:Fedex Charge",
+    "label": "Fedex HC"
+  },
+  "freight charge": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Trucking Charge",
+    "label": "FREIGHT CHARGE"
+  },
+  "backfill": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "BACKFILL"
+  },
+  "product exam fee": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:FSIS-Lab fee",
+    "label": "PRODUCT EXAM FEE"
+  },
+  "rehandling": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse rehandling",
+    "label": "REHANDLING"
+  },
+  "transfer charge lot 26212": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "Transfer Charge: Lot 26212"
+  },
+  "order release": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "ORDER RELEASE"
+  },
+  "chassis fee": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Chassis rental",
+    "label": "CHASSIS FEE"
+  },
+  "prepull": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Pre-pull",
+    "label": "PREPULL"
+  },
+  "ssa to santa clara": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Trucking Charge",
+    "label": "SSA TO SANTA CLARA"
+  },
+  "fuel adjustable rate": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Increasing Fuel Surcharge",
+    "label": "FUEL-ADJUSTABLE RATE"
+  },
+  "gate in out fee": {
+    "account": "Merchandise Clearing Fee:Terminal Fee:Gate charge",
+    "label": "GATE IN/OUT FEE"
+  },
+  "own chassis charge": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Chassis rental",
+    "label": "OWN CHASSIS CHARGE"
+  },
+  "over weight": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Overweight Surcharge",
+    "label": "OVER WEIGHT"
+  },
+  "wait time": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Waiting charge",
+    "label": "WAIT TIME"
+  },
+  "bobtail": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Trucking Charge",
+    "label": "BOBTAIL"
+  },
+  "container storage": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Trucking Charge",
+    "label": "CONTAINER STORAGE"
+  },
+  "chassis": {
+    "account": "Merchandise Clearing Fee:Freight Costs:Chassis rental",
+    "label": "CHASSIS"
+  },
+  "storage renewal 12 07 2025 3000cs": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Storage renewal",
+    "label": "STORAGE RENEWAL 12/07/2025: 3000CS"
+  },
+  "manual order entry": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "MANUAL ORDER ENTRY"
+  },
+  "loading truck": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Unloading",
+    "label": "LOADING TRUCK"
+  },
+  "seals": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Stretch wrapped",
+    "label": "SEALS"
+  },
+  "cbp duty fee subject to liquidation sect 122": {
+    "account": "Merchandise Clearing Fee:NTE52",
+    "label": "CBP DUTY & FEE SUBJECT TO LIQUIDATION → Sect 122"
+  },
+  "usda exam": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:USDA Inspection",
+    "label": "USDA EXAM"
+  },
+  "transfer charge lot 26300": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "Transfer Charge: Lot 26300"
+  },
+  "all in for 1st month products with usda inspection 11 09 2026 12 08 2026": {
+    "account": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge",
+    "label": "All-in for 1st month (Products with USDA Inspection): (11/09/2026 - 12/08/2026)"
+  }
+}

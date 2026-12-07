@@ -1,0 +1,262 @@
+[
+  {
+    "name": "Bond fee",
+    "path": "Merchandise Clearing Fee:Bond fee"
+  },
+  {
+    "name": "Brokerage and Handling Fee",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee"
+  },
+  {
+    "name": "Admin charge",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Admin charge"
+  },
+  {
+    "name": "Bill of Lading",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Bill of Lading"
+  },
+  {
+    "name": "Collect charge",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Collect charge"
+  },
+  {
+    "name": "Courier",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Courier"
+  },
+  {
+    "name": "Custom Entry fee",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Custom Entry fee"
+  },
+  {
+    "name": "Custom Exam",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Custom Exam"
+  },
+  {
+    "name": "Disbursement Fee",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Disbursement Fee"
+  },
+  {
+    "name": "DO Charge",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:DO Charge"
+  },
+  {
+    "name": "Document fee",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Document fee"
+  },
+  {
+    "name": "Fedex Charge",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Fedex Charge"
+  },
+  {
+    "name": "Forwarder Charge Advanced",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Forwarder Charge Advanced"
+  },
+  {
+    "name": "Handling Charge",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Handling Charge"
+  },
+  {
+    "name": "ISF Filing",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:ISF Filing"
+  },
+  {
+    "name": "Scanning fee",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:Scanning fee"
+  },
+  {
+    "name": "USDA Handling",
+    "path": "Merchandise Clearing Fee:Brokerage and Handling Fee:USDA Handling"
+  },
+  {
+    "name": "Freight Costs",
+    "path": "Merchandise Clearing Fee:Freight Costs"
+  },
+  {
+    "name": "Carrier Wharfage",
+    "path": "Merchandise Clearing Fee:Freight Costs:Carrier Wharfage"
+  },
+  {
+    "name": "Chassis rental",
+    "path": "Merchandise Clearing Fee:Freight Costs:Chassis rental"
+  },
+  {
+    "name": "Clean Truck",
+    "path": "Merchandise Clearing Fee:Freight Costs:Clean Truck"
+  },
+  {
+    "name": "D/O Diversion Fee",
+    "path": "Merchandise Clearing Fee:Freight Costs:D/O Diversion Fee"
+  },
+  {
+    "name": "Detention",
+    "path": "Merchandise Clearing Fee:Freight Costs:Detention"
+  },
+  {
+    "name": "Dry run",
+    "path": "Merchandise Clearing Fee:Freight Costs:Dry run"
+  },
+  {
+    "name": "Genset split",
+    "path": "Merchandise Clearing Fee:Freight Costs:Genset split"
+  },
+  {
+    "name": "Increasing Fuel Surcharge",
+    "path": "Merchandise Clearing Fee:Freight Costs:Increasing Fuel Surcharge"
+  },
+  {
+    "name": "Overweight Surcharge",
+    "path": "Merchandise Clearing Fee:Freight Costs:Overweight Surcharge"
+  },
+  {
+    "name": "Per Diem",
+    "path": "Merchandise Clearing Fee:Freight Costs:Per Diem"
+  },
+  {
+    "name": "Pre-pull",
+    "path": "Merchandise Clearing Fee:Freight Costs:Pre-pull"
+  },
+  {
+    "name": "Rail fee",
+    "path": "Merchandise Clearing Fee:Freight Costs:Rail fee"
+  },
+  {
+    "name": "Trucking Charge",
+    "path": "Merchandise Clearing Fee:Freight Costs:Trucking Charge"
+  },
+  {
+    "name": "Waiting charge",
+    "path": "Merchandise Clearing Fee:Freight Costs:Waiting charge"
+  },
+  {
+    "name": "NTE52",
+    "path": "Merchandise Clearing Fee:NTE52"
+  },
+  {
+    "name": "Prepaid Duty",
+    "path": "Merchandise Clearing Fee:Prepaid Duty"
+  },
+  {
+    "name": "Reciprocal Tariff duty",
+    "path": "Merchandise Clearing Fee:Reciprocal Tariff duty"
+  },
+  {
+    "name": "Sect 122 duty",
+    "path": "Merchandise Clearing Fee:Sect 122 duty"
+  },
+  {
+    "name": "Terminal Fee",
+    "path": "Merchandise Clearing Fee:Terminal Fee"
+  },
+  {
+    "name": "Demurrage",
+    "path": "Merchandise Clearing Fee:Terminal Fee:Demurrage"
+  },
+  {
+    "name": "Gate charge",
+    "path": "Merchandise Clearing Fee:Terminal Fee:Gate charge"
+  },
+  {
+    "name": "Landing Fee",
+    "path": "Merchandise Clearing Fee:Terminal Fee:Landing Fee"
+  },
+  {
+    "name": "Pier Pass",
+    "path": "Merchandise Clearing Fee:Terminal Fee:Pier Pass"
+  },
+  {
+    "name": "Port congestion",
+    "path": "Merchandise Clearing Fee:Terminal Fee:Port congestion"
+  },
+  {
+    "name": "Toll Fee",
+    "path": "Merchandise Clearing Fee:Terminal Fee:Toll Fee"
+  },
+  {
+    "name": "X-Ray",
+    "path": "Merchandise Clearing Fee:Terminal Fee:X-Ray"
+  },
+  {
+    "name": "US Custom Charge",
+    "path": "Merchandise Clearing Fee:US Custom Charge"
+  },
+  {
+    "name": "Harbor Maintenance Fee",
+    "path": "Merchandise Clearing Fee:US Custom Charge:Harbor Maintenance Fee"
+  },
+  {
+    "name": "Merchandise Processing Fee",
+    "path": "Merchandise Clearing Fee:US Custom Charge:Merchandise Processing Fee"
+  },
+  {
+    "name": "Warehousing fee",
+    "path": "Merchandise Clearing Fee:Warehousing fee"
+  },
+  {
+    "name": "Case stamping",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Case stamping"
+  },
+  {
+    "name": "Container door open",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Container door open"
+  },
+  {
+    "name": "FSIS-Lab fee",
+    "path": "Merchandise Clearing Fee:Warehousing fee:FSIS-Lab fee"
+  },
+  {
+    "name": "FSIS service fee",
+    "path": "Merchandise Clearing Fee:Warehousing fee:FSIS service fee"
+  },
+  {
+    "name": "Pallet charge",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Pallet charge"
+  },
+  {
+    "name": "Reefer Plug In",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Reefer Plug In"
+  },
+  {
+    "name": "Refused dump & destroy",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Refused dump & destroy"
+  },
+  {
+    "name": "Rewrap",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Rewrap"
+  },
+  {
+    "name": "Sorting charge",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Sorting charge"
+  },
+  {
+    "name": "Storage & Mornitoring",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Storage & Mornitoring"
+  },
+  {
+    "name": "Storage renewal",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Storage renewal"
+  },
+  {
+    "name": "Stretch wrapped",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Stretch wrapped"
+  },
+  {
+    "name": "Unloading",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Unloading"
+  },
+  {
+    "name": "USDA Inspection",
+    "path": "Merchandise Clearing Fee:Warehousing fee:USDA Inspection"
+  },
+  {
+    "name": "Warehouse stge",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Warehouse stge"
+  },
+  {
+    "name": "Wse handling charge",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Wse handling charge"
+  },
+  {
+    "name": "Wse rehandling",
+    "path": "Merchandise Clearing Fee:Warehousing fee:Wse rehandling"
+  }
+]

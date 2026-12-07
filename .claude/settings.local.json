@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node _test.mjs)",
+      "Bash(node server.js)",
+      "Bash(curl -s -F \"file=@D:/Goody/Account list/AccountList.pdf\" http://localhost:3000/api/accounts)",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(s\\);console.log\\('count:',j.count\\);console.log\\('sample:',j.accounts.slice\\(0,3\\).map\\(a=>a.path\\)\\);}\\)\")",
+      "Bash(curl -s -F \"files=@Goody_PSI260105_EMCU5388112.pdf\" http://localhost:3000/api/parse)",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(s\\);const b=j.bills[0];console.log\\('hasAccounts:',j.hasAccounts\\);console.log\\('lineItems:',JSON.stringify\\(b.lineItems.map\\(l=>\\({desc:l.description,acct:l.account,match:l.matchType,score:l.score&&l.score.toFixed\\(2\\)}\\)\\),null,0\\)\\);}\\)\")",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(s\\);console.log\\('ok:',j.ok,'| mappings:',JSON.stringify\\(j.mappings\\)\\);}\\)\")",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>{const b=JSON.parse\\(s\\).bills[0];console.log\\(JSON.stringify\\(b.lineItems.map\\(l=>\\({desc:l.description,acct:l.account,match:l.matchType}\\)\\)\\)\\);}\\)\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/iif -H 'Content-Type: application/json' -d '{\"apAccount\":\"Account Payable\",\"por\":\"POR23\",\"bills\":[{\"vendor\":\"ROYAL FOODS DISTRIBUTION\",\"invoiceNumber\":\"PSI260105\",\"date\":\"01/09/2026\",\"container\":\"EMCU5388112\",\"lineItems\":[{\"account\":\"Merchandise Clearing Fee:Brokerage and Handling Fee:Handling Charge\",\"amount\":9.75}]}]}')",
+      "Bash(echo '{}')",
+      "Bash(node -e \"console.log\\(JSON.parse\\(require\\('fs'\\).readFileSync\\('data/accounts.json'\\)\\).length + ' accounts'\\)\")",
+      "Bash(curl -s -o /dev/null -w \"styles.css: HTTP %{http_code}\\\\n\" http://localhost:3000/styles.css)",
+      "Bash(curl -s http://localhost:3000/styles.css)",
+      "Bash(powershell -Command 'Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }')",
+      "Bash(curl -s -o /dev/null -w \"server: HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/app.js)",
+      "Bash(node --check public/app.js)",
+      "Bash(curl -s -o /dev/null -w \"server HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(cat)",
+      "Bash(node _t4.mjs)",
+      "Bash(rm -f _t4.mjs)",
+      "Bash(curl -s -o /dev/null -w \"index: HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -F \"file=@Goody_PSI260105_EMCU5388112.pdf\" http://localhost:3000/api/cbp)",
+      "Bash(curl -s -F \"file=@C:/Users/khang.to/OneDrive - GreenFarms SeaFoods Joint Stock Company/CSM USA Project management - Documents/General/Shipping documents/2026/044.2026 - TTNU8382119/8P5-0093056-2-7501.pdf\" http://localhost:3000/api/cbp)",
+      "Bash(node _t8.mjs)",
+      "Bash(rm -f _t8.mjs)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(node -e \"import\\('./parser.js'\\).then\\(m=>console.log\\('parseClassList:', typeof m.parseClassList\\)\\)\")",
+      "Bash(curl -s http://localhost:3000/api/accounts)",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(s\\);console.log\\('accounts:',j.accounts.length,'| classes:',\\(j.classes||[]\\).length,'| mappings:',Object.keys\\(j.mappings||{}\\).length\\);}\\)\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/iif -H 'Content-Type: application/json' -d '{ *)",
+      "Bash(node -e \"import\\('./parser.js'\\).then\\(m=>console.log\\('isItemMode:', typeof m.isItemMode\\)\\)\")",
+      "Bash(rm -f qb-tests/*.iif)",
+      "Bash(rmdir qb-tests *)",
+      "WebSearch",
+      "Bash(curl *)",
+      "Bash(netstat -ano)"
+    ]
+  }
+}

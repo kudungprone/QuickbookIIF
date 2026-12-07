@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QuickBook tools</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="wsBar" class="ws-bar">
+    <div class="ws-inner">
+      <span class="ws-label">Công ty</span>
+      <select id="wsSelect" class="ws-select" title="Chọn công ty đang làm việc"></select>
+      <button id="wsAddBtn" class="btn tiny">➕ Thêm công ty</button>
+      <button id="wsRenameBtn" class="btn tiny">✎ Đổi tên</button>
+      <span class="ws-hint" id="wsHint"></span>
+    </div>
+  </div>
+
+  <header>
+    <h1>QuickBook tools</h1>
+    <nav class="tabs">
+      <button class="tab active" data-view="bill-import">Bill Import</button>
+      <button class="tab" data-view="invoice-export">Invoice Export</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ View: Bill Import ============ -->
+    <div id="view-bill-import" class="view">
+    <p class="sub">Import hóa đơn PDF · nhận diện thông tin · map account · xuất file IIF (giao dịch Bill)</p>
+    <!-- Account list -->
+    <section class="card">
+      <div class="acct-head">
+        <div>
+          <h2>1 · Chart of Accounts (nhánh Merchandise Clearing Fee)</h2>
+          <p class="hint" id="acctStatus">Chưa nạp account list.</p>
+        </div>
+        <div>
+          <input type="file" id="acctInput" accept="application/pdf" hidden />
+          <button id="acctBtn" class="btn">Nạp / cập nhật account list (PDF)</button>
+        </div>
+      </div>
+      <hr class="soft" />
+      <div class="acct-head">
+        <div>
+          <h2>1b · Class List (để đối chiếu class đã tạo)</h2>
+          <p class="hint" id="classStatus">Chưa nạp class list — sẽ không kiểm tra được class nào chưa tạo.</p>
+        </div>
+        <div>
+          <input type="file" id="classInput" accept="application/pdf" hidden />
+          <button id="classBtn" class="btn">Nạp / cập nhật class list (PDF)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Session config -->
+    <section class="card">
+      <h2>2 · Thiết lập phiên import</h2>
+      <div class="config">
+        <label>POR (class):
+          <input type="text" id="por" placeholder="VD: POR23" />
+        </label>
+        <label>Tài khoản phải trả (A/P):
+          <input type="text" id="apAccount" value="Accounts Payable" />
+        </label>
+        <label>Account cho item (CSM/trống):
+          <input type="text" id="itemAccount" value="Logistic Clearance" />
+        </label>
+        <span class="hint">Mỗi dòng sẽ mang class <code id="clsHint">POR:&lt;container&gt;</code></span>
+      </div>
+    </section>
+
+    <!-- Upload bills -->
+    <section class="card" id="drop-card">
+      <h2>3 · Import bill PDF</h2>
+      <div id="dropzone" class="dropzone">
+        <input type="file" id="fileInput" accept="application/pdf" multiple hidden />
+        <div class="dz-inner">
+          <div class="dz-icon">📄</div>
+          <p><strong>Kéo thả file PDF vào đây</strong> hoặc <button type="button" id="browseBtn" class="link">chọn file</button></p>
+          <p class="hint">Có thể chọn nhiều file cùng lúc</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="statusBar" class="status" hidden></section>
+
+    <div id="moduleBar" class="subtab-bar" hidden>
+      <div class="subtabs">
+        <button class="subtab active" data-module="1">Module 1 · Bill Expense (<span id="count">0</span>)</button>
+        <button class="subtab" data-module="2">Module 2 · Bill Service (<span id="svcCount">0</span>)</button>
+        <button class="subtab" data-module="3">Module 3 · Bill chưa có class (<span id="missCount">0</span>)</button>
+      </div>
+      <div class="actions">
+        <button id="clearBtn" class="btn ghost">Xóa hết</button>
+      </div>
+    </div>
+
+    <section id="results" class="card" hidden>
+      <div class="toolbar">
+        <p class="hint">Bill có class cha <strong>POR</strong> → ghi theo <strong>account</strong>. Chọn account cho mỗi dòng; app nhớ cho lần sau.</p>
+        <button id="genExpenseBtn" class="btn primary">Tải Bill Expense IIF ⬇</button>
+      </div>
+      <div class="table-wrap">
+        <table id="billsTable">
+          <thead>
+            <tr>
+              <th>File</th><th>Vendor</th><th>Invoice #</th><th>Ngày</th>
+              <th>Mô tả → Account (QuickBooks)</th><th class="num">Amount</th><th>Class</th><th>Container</th><th></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="billService" class="card" hidden>
+      <div class="toolbar">
+        <p class="hint">Bill có class cha <strong>CSM Service</strong> hoặc <strong>không có</strong> → ghi <strong>Bill Items</strong>. Chọn 1 item cho cả bill; mô tả từng dòng → Memo.</p>
+        <button id="genServiceBtn" class="btn primary">Tải Bill Service IIF ⬇</button>
+      </div>
+      <div class="table-wrap">
+        <table id="serviceTable">
+          <thead>
+            <tr>
+              <th>Invoice #</th><th>Vendor</th><th>Ngày</th><th>Container</th><th>Item</th>
+              <th>Chi tiết (→ Memo)</th><th class="num">Qty</th><th class="num">Rate</th><th class="num">Amount</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="missingClass" class="card" hidden>
+      <p class="hint" id="missingHint"></p>
+      <div class="table-wrap">
+        <table id="missingTable">
+          <thead>
+            <tr>
+              <th>Invoice #</th><th>Vendor</th><th>Ngày</th><th>Container</th>
+              <th>Class cha</th><th>Class kết quả</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="previewCard" class="card" hidden>
+      <h2>Xem trước IIF · <span id="previewLabel">Bill Expense</span></h2>
+      <pre id="iifPreview"></pre>
+    </section>
+    </div><!-- /view-bill-import -->
+
+    <!-- ============ View: Invoice Export ============ -->
+    <div id="view-invoice-export" class="view" hidden>
+      <section class="card">
+        <h2>Invoice Export</h2>
+        <p class="hint">Xuất Invoice (AR) từ các <strong>Bill Service</strong> đã nhập bên Bill Import — pass-through (cùng số tiền, class, item). Số invoice tự tăng.</p>
+        <div class="config">
+          <label>Số Invoice bắt đầu:
+            <input type="text" id="invStart" placeholder="VD: 1001" />
+          </label>
+          <label>Tài khoản A/R:
+            <input type="text" id="arAccount" value="Accounts Receivable" />
+          </label>
+          <label>Account thu (item):
+            <input type="text" id="incomeAccount" value="Logistic Clearance" />
+          </label>
+        </div>
+        <hr class="soft" />
+        <div class="acct-head">
+          <div>
+            <strong>Danh sách khách</strong>
+            <p class="hint" id="custStatus">Chưa nạp danh sách khách.</p>
+          </div>
+          <div>
+            <input type="file" id="custInput" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden />
+            <button id="custTemplateBtn" class="btn">Tải template khách (xlsx)</button>
+            <button id="custBtn" class="btn">Nạp danh sách khách (xlsx)</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Import bill service directly here to create invoices -->
+      <section class="card">
+        <h2>Import bill service → tạo invoice</h2>
+        <div id="invDropzone" class="dropzone">
+          <input type="file" id="invFileInput" accept="application/pdf" multiple hidden />
+          <div class="dz-inner">
+            <div class="dz-icon">🧾</div>
+            <p><strong>Kéo thả bill service (PDF)</strong> hoặc <button type="button" id="invBrowseBtn" class="link">chọn file</button> — tạo invoice tương ứng</p>
+            <p class="hint">Bill nhập ở đây mặc định class cha CSM Service. Cũng dùng chung với Bill Service bên Bill Import.</p>
+          </div>
+        </div>
+      </section>
+
+      <div id="invBar" class="subtab-bar" hidden>
+        <div class="subtabs">
+          <button class="inv-subtab active" data-inv="all">Invoices (<span id="invCount">0</span>)</button>
+          <button class="inv-subtab" data-inv="missing">Class chưa tồn tại (<span id="invMissCount">0</span>)</button>
+          <button class="inv-subtab" data-inv="data">Data (<span id="invDataCount">0</span>)</button>
+        </div>
+        <div class="actions">
+          <button id="printInvoiceBtn" class="btn">In Invoice (PDF) 🖨</button>
+          <button id="refreshInvBtn" class="btn ghost">Làm mới ↻</button>
+          <button id="genInvoiceBtn" class="btn primary">Tải Invoice IIF ⬇</button>
+        </div>
+      </div>
+
+      <section id="invResults" class="card" hidden>
+        <p class="hint" id="invHint"></p>
+        <div class="table-wrap">
+          <table id="invoiceTable">
+            <thead>
+              <tr>
+                <th>Số Bill</th><th>Invoice #</th><th>Khách hàng</th><th>Ngày</th><th>Container</th>
+                <th>Class cha</th><th>Class</th><th>Item</th>
+                <th>Chi tiết (Memo)</th><th class="num">Qty</th><th class="num">Rate</th><th class="num">Amount</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="invData" class="card" hidden>
+        <p class="hint">Danh sách invoice đã lưu (cập nhật mỗi khi tải Invoice IIF).</p>
+        <div class="table-wrap">
+          <table id="invDataTable">
+            <thead>
+              <tr><th>Số Invoice</th><th>Số Bill</th><th>Ngày</th><th>Số Container</th><th class="num">Tổng tiền</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="invPdfPreviewCard" class="card" hidden>
+        <div class="toolbar">
+          <h2>Xem trước Invoice PDF (mỗi trang = 1 invoice)</h2>
+          <button id="downloadInvZipBtn" class="btn primary">Tải ZIP (mỗi invoice 1 file) ⬇</button>
+        </div>
+        <iframe id="invPdfFrame" class="pdf-frame"></iframe>
+      </section>
+
+      <section id="invPreviewCard" class="card" hidden>
+        <h2>Xem trước Invoice IIF</h2>
+        <pre id="invPreview"></pre>
+      </section>
+    </div><!-- /view-invoice-export -->
+
+    <datalist id="custList"></datalist>
+  </main>
+
+  <datalist id="acctList"></datalist>
+  <datalist id="parentClassList"></datalist>
+  <datalist id="classList"></datalist>
+  <script src="app.js"></script>
+</body>
+</html>
